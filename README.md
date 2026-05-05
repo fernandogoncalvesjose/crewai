@@ -1,4 +1,4 @@
-# Crewai
+# CrewAI
 
 Projeto de pesquisa e desenvolvimento centrado no uso de CrewAI: criação de agents, tasks e crew, incluindo suporte a múltiplos agentes colaborando em um mesmo fluxo de trabalho.
 
@@ -76,3 +76,11 @@ Isso permite validar como agentes independentes podem trabalhar juntos em um mes
 - Mantenha chaves e segredos em arquivos de ambiente (`.env`) e fora do controle de versão.
 - Use `.gitignore` para evitar versionar dados sensíveis e artefatos temporários.
 - Ajuste e expanda o projeto conforme forem evoluindo os casos de uso de CrewAI.
+
+## Exemplo aberto do relatório
+
+O `mercado/artigo.md` está disponível como exemplo aberto para leitura. Ele pode ser visualizado diretamente em Markdown ou convertido para HTML como `mercado/artigo.html`.
+
+- O arquivo apresenta uma análise estruturada do mercado de tecnologia em 2024.
+- Ele funciona como um exemplo prático do resultado esperado para relatórios gerados dentro deste projeto.
+- Para ver o conteúdo, abra `mercado/artigo.md` no editor ou abra `mercado/artigo.html` no navegador.
